@@ -1,12 +1,2 @@
 # Berry Class
 Extensión de Chrome (Vue 3 + Vite + CRXJS, Manifest V3) y backend (FastAPI + MongoDB) para planificar clases y generar evaluaciones con Gemini.
-
-## Contenido
-
-| Archivo | Líneas del original | Qué falta |
-| --- | --- | --- |
-| `app-extension/src/content/views/App.vue` | 370 | Desde el final de `isKolibriUrl()`: resto del script, plantilla y estilos. En `isYoutubeUrl()` el original tiene al menos una condición más, cortada en la captura |
-| `app-extension/src/content/main.js` | 83 | Final de `watchTabMessages()`, montaje de la app y arranque |
-| `app-extension/src/content/gemini.js` | 77 | Lectura del prompt pendiente y arranque |
-| `app-extension-api/services/curriculum_service.py` | 53 | Final de `serialize_item()` |
-| `app-extension-api/controllers/forms_controller.py` | 82 | Imports de FastAPI, final de `store_quiz()` y `forms_http_exception()`
