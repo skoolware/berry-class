@@ -1,0 +1,106 @@
+.settings-view {
+  background: #fff;
+  border-radius: 8px;
+  margin: 0 10px;
+  padding: 25px 20px;
+}
+.settings-notice {
+  color: #4e5668;
+  background: #fff;
+  border: 1px solid #dfe3eb;
+  border-radius: 8px;
+  margin-bottom: 10px;
+  padding: 9px 11px;
+  font-size: 12px;
+  line-height: 1.35;
+}
+.settings-notice strong {
+  color: #202124;
+  font-weight: 700;
+}
+.settings-tabs__tab .v-btn__content {
+  align-items: center;
+  gap: 6px;
+  display: inline-flex;
+}
+.settings-tabs__check {
+  color: #1a73e8;
+}
+.settings-section {
+  gap: 12px;
+  padding: 8px 0 20px;
+  display: grid;
+}
+.settings-section + .settings-section {
+  border-top: 1px solid #ececf1;
+  padding-top: 15px;
+}
+.settings-section h2 {
+  font-size: var(--font-size-title);
+  margin: 0;
+  font-weight: 700;
+}
+.settings-section p {
+  color: #555563;
+  font-size: var(--font-size-small);
+  margin: 0;
+}
+.settings-section a {
+  color: #555563;
+  width: max-content;
+  font-size: var(--font-size-small);
+}
+.settings-section .settings-section__help {
+  line-height: 1.2;
+}
+.settings-section .settings-section__status {
+  color: #323846;
+  line-height: 1.2;
+}
+.settings-section .settings-section__success,
+.settings-section .settings-section__error {
+  color: #4e5668;
+  line-height: 1.2;
+}
+.settings-section code {
+  font-family: var(--extension-font);
+  font-size: var(--font-size-small);
+  background: #f1f2f5;
+  border-radius: 3px;
+  padding: 1px 4px;
+  font-weight: 400;
+}
+.api-key-view {
+  padding-block: 20px 18px;
+}
+.api-key-section {
+  gap: 16px;
+  padding: 0;
+}
+.api-key-panel {
+  gap: 16px;
+  display: grid;
+}
+.api-key-section .settings-section__help {
+  color: #555563;
+}
+.api-key-section .settings-section__success {
+  color: #107c41;
+  font-weight: 700;
+}
+.api-key-section .settings-section__error {
+  color: #b42318;
+  font-weight: 700;
+}
+.api-key-section a {
+  color: #1c7ed6;
+  text-decoration: none;
+}
+.api-key-section a:hover {
+  text-decoration: underline;
+}
+@media (width<=440px) {
+  .settings-view {
+    padding-inline: 14px;
+  }
+}

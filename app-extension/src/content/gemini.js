@@ -52,3 +52,23 @@ function waitForInputAndInsert(text) {
     tryInsert()
   })
 }
+
+async function insertPendingPrompt() {
+  const { pendingPrompt } = await chrome.storage.local.get(PENDING_PROMPT_KEY)
+  if (!pendingPrompt?.text) {
+    return
+  }
+
+  const isRecent = Date.now() - pendingPrompt.createdAt < MAX_PROMPT_AGE_MS
+  if (!isRecent) {
+    await chrome.storage.local.remove(PENDING_PROMPT_KEY)
+    return
+  }
+
+  const inserted = await waitForInputAndInsert(pendingPrompt.text)
+  if (inserted) {
+    await chrome.storage.local.remove(PENDING_PROMPT_KEY)
+  }
+}
+
+insertPendingPrompt()

@@ -1,0 +1,105 @@
+.loading-spinner {
+  box-sizing: border-box;
+  color: #343846;
+  background: #e7e7e7;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  min-height: 100vh;
+  font-family:
+    Google Sans,
+    Google Sans Text,
+    Roboto,
+    Arial,
+    sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  display: flex;
+}
+.loading-spinner__circle {
+  box-sizing: border-box;
+  border: 4px solid #68718433;
+  border-top-color: #687184;
+  border-radius: 50%;
+  width: 38px;
+  height: 38px;
+  animation: 0.7s linear infinite loading-spinner-rotate;
+}
+@keyframes loading-spinner-rotate {
+  to {
+    transform: rotate(360deg);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .loading-spinner__circle {
+    animation-duration: 1.4s;
+  }
+}
+.unsupported-page {
+  box-sizing: border-box;
+  color: #343846;
+  text-align: center;
+  background: #e7e7e7;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  min-height: 100vh;
+  padding: 32px;
+  font-family:
+    Google Sans,
+    Google Sans Text,
+    Roboto,
+    Arial,
+    sans-serif;
+  display: flex;
+}
+.unsupported-page img {
+  object-fit: contain;
+  width: 48px;
+  height: 48px;
+}
+.unsupported-page h1 {
+  margin: 18px 0 8px;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1.25;
+}
+.unsupported-page p {
+  color: #555563;
+  max-width: 340px;
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.45;
+}
+body {
+  background: #e7e7e7;
+  min-height: 100vh;
+  margin: 0;
+  font-family:
+    Google Sans,
+    Google Sans Text,
+    Roboto,
+    Arial,
+    sans-serif;
+  font-size: 14px;
+}
+#app {
+  min-height: 100vh;
+}
+.v-application,
+.v-overlay-container,
+.v-overlay-container .v-list,
+.v-overlay-container .v-list-item,
+.v-overlay-container .v-list-item-title,
+.v-overlay-container .v-list-item-subtitle {
+  font-family:
+    Google Sans,
+    Google Sans Text,
+    Roboto,
+    Arial,
+    sans-serif !important;
+  font-size: 14px !important;
+}
