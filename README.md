@@ -2,8 +2,6 @@
 
 Extensión de Chrome (Vue 3 + Vite + CRXJS, Manifest V3) y backend (FastAPI + MongoDB) para planificar clases y generar evaluaciones con Gemini.
 
-> **Código incompleto: no compila ni se ejecuta.** Contiene solo los extractos publicados en el "Informe Técnico de Desarrollo de Software — Berry Class" (Skoolware). El código completo está en el repositorio privado `app-conticgo-class`.
-
 ## Contenido
 
 | Archivo | Líneas del original | Qué falta |
