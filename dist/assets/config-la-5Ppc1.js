@@ -1,0 +1,1 @@
+var e=`https://conticgo-extension-api.berrylabs.la`;export{e as t};
