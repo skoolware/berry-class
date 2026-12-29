@@ -9,11 +9,4 @@ Extensión de Chrome (Vue 3 + Vite + CRXJS, Manifest V3) y backend (FastAPI + Mo
 | `app-extension/src/content/main.js` | 83 | Final de `watchTabMessages()`, montaje de la app y arranque |
 | `app-extension/src/content/gemini.js` | 77 | Lectura del prompt pendiente y arranque |
 | `app-extension-api/services/curriculum_service.py` | 53 | Final de `serialize_item()` |
-| `app-extension-api/controllers/forms_controller.py` | 82 | Imports de FastAPI, final de `store_quiz()` y `forms_http_exception()` |
-
-Los comentarios `...` marcan los cortes que hizo el informe.
-
-## Archivos que no están en el informe
-
-- Extensión: `manifest.config.js`, `package.json`, `vite.config.js`, `src/config.js`, `src/content/events.js` y las carpetas `background`, `components`, `css`, `plugins`, `popup`, `services`, `sidepanel`.
-- Backend: los demás controladores y servicios, `schemas`, `db`, `dependencies` y la configuración de Docker.
+| `app-extension-api/controllers/forms_controller.py` | 82 | Imports de FastAPI, final de `store_quiz()` y `forms_http_exception()`
