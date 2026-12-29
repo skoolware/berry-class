@@ -1,0 +1,10 @@
+node_modules/
+dist/
+__pycache__/
+.venv/
+# Credenciales: no subir nunca
+.env
+.env.*
+!.env.example
+service-accounts/
+*.pem
